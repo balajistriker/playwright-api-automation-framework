@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["data"],
+  "properties": {
+    "data": {
+      "type": "object",
+      "required": ["id", "email", "first_name"],
+      "properties": {
+        "id": { "type": "integer" },
+        "email": { "type": "string" },
+        "first_name": { "type": "string" }
+      }
+    }
+  }
+}
